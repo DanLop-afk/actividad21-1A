@@ -9,13 +9,13 @@ permalink: /laboratorio/
 
 Uso esta lista para evitar copiar el proyecto completo al servidor.
 
-| Paso | Qu? espero encontrar |
+| Paso | Qué espero encontrar |
 | --- | --- |
-| Identificar el equipo con `hostname` | El nodo de la pr?ctica |
+| Identificar el equipo con `hostname` | El nodo de la práctica |
 | Compilar con `bundle exec jekyll build` | La carpeta **_site** |
 | Revisar `_site/assets/` | Estilos y diagramas |
 
-### Prueba r?pida
+### Prueba rápida
 
 ```bash
 test -s _site/index.html && test -s _site/404.html && echo "Portada y error disponibles"
@@ -23,4 +23,4 @@ test -s _site/index.html && test -s _site/404.html && echo "Portada y error disp
 
 > Esta prueba solo comprueba que los archivos existen y tienen contenido.
 
-Despu?s abro una entrada y pruebo una ruta inventada. [Volver a la portada]({{ '/' | relative_url }})
+Después abro una entrada y pruebo una ruta inventada. [Volver a la portada]({{ '/' | relative_url }})
