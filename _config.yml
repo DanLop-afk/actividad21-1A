@@ -1,0 +1,14 @@
+title: "Bit?cora de redes"
+author: Daniel
+description: "Mis pr?cticas de ASIR, desde el primer cable hasta la publicaci?n de una web."
+email: ""
+twitter_username: ""
+github_username: "DanLop-afk"
+url: "https://danlop-afk.github.io"
+baseurl: "/actividad21-1A"
+theme: minima
+lang: es
+timezone: Europe/Madrid
+permalink: /apuntes/:title/
+header_pages: [laboratorio.md, about.md]
+exclude: [Gemfile, Gemfile.lock, vendor, README.md, node_modules]
